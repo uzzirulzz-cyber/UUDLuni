@@ -1,0 +1,6 @@
+{
+  "name": "University of Diverse Languages",
+  "description": "A premium, futuristic platform for international language education featuring interactive global learning, accredited certifications, student portal, and AI language assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
